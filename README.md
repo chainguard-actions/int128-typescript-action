@@ -22,6 +22,7 @@ Hardened by [Chainguard](https://www.chainguard.dev) from the upstream action at
 | v0.62.0 | [`v0.62.0`](https://github.com/chainguard-actions/int128-typescript-action/tree/v0.62.0) | [`d7f0d44`](https://github.com/int128/typescript-action/commit/d7f0d44b7e5332aa2a38ac3857d28ddb853e5776) | [`HARDENING.md`](https://github.com/chainguard-actions/int128-typescript-action/blob/v0.62.0/HARDENING.md) |
 | v0.63.0 | [`v0.63.0`](https://github.com/chainguard-actions/int128-typescript-action/tree/v0.63.0) | [`90f8bb4`](https://github.com/int128/typescript-action/commit/90f8bb437e2c2996c064524a088285172fd62ace) | [`HARDENING.md`](https://github.com/chainguard-actions/int128-typescript-action/blob/v0.63.0/HARDENING.md) |
 | v0.64.0 | [`v0.64.0`](https://github.com/chainguard-actions/int128-typescript-action/tree/v0.64.0) | [`29f6a92`](https://github.com/int128/typescript-action/commit/29f6a92d427aebb43f1f7fccbd4bbed29b1aeee0) | [`HARDENING.md`](https://github.com/chainguard-actions/int128-typescript-action/blob/v0.64.0/HARDENING.md) |
+| v0.65.0 | [`v0.65.0`](https://github.com/chainguard-actions/int128-typescript-action/tree/v0.65.0) | [`5ba2b7a`](https://github.com/int128/typescript-action/commit/5ba2b7a78c33657b10567facbd092bae8d353713) | [`HARDENING.md`](https://github.com/chainguard-actions/int128-typescript-action/blob/v0.65.0/HARDENING.md) |
 
 ## Privacy
 
